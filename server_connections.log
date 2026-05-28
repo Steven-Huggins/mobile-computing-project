@@ -1,0 +1,255 @@
+2024-11-17 01:58:14 - Server started on localhost:5904
+2024-11-17 01:58:15 - New connection from ('127.0.0.1', 59205) at 2024-11-17 01:58:15.984917. Total connections from this IP: 1
+2024-11-17 01:58:15 - New connection from ('127.0.0.1', 59206) at 2024-11-17 01:58:15.985184. Total connections from this IP: 2
+2024-11-17 01:58:15 - New connection from ('127.0.0.1', 59207) at 2024-11-17 01:58:15.985321. Total connections from this IP: 3
+2024-11-17 01:58:18 - User user1 logged in from ('127.0.0.1', 59205)
+2024-11-17 01:58:18 - User user2 logged in from ('127.0.0.1', 59206)
+2024-11-17 01:58:19 - User user3 logged in from ('127.0.0.1', 59207)
+2024-11-17 01:58:53 - User user1 disconnected from ('127.0.0.1', 59205). Session duration: 0:00:37.101337
+2024-11-17 01:58:53 - User user2 disconnected from ('127.0.0.1', 59206). Session duration: 0:00:37.101499
+2024-11-17 01:58:53 - User user3 disconnected from ('127.0.0.1', 59207). Session duration: 0:00:37.101487
+2024-11-17 02:08:14 - Server started on localhost:5904
+2024-11-17 02:08:16 - New connection from ('127.0.0.1', 61062) at 2024-11-17 02:08:16.774033. Total connections from this IP: 1
+2024-11-17 02:08:16 - New connection from ('127.0.0.1', 61063) at 2024-11-17 02:08:16.774525. Total connections from this IP: 2
+2024-11-17 02:08:16 - New connection from ('127.0.0.1', 61064) at 2024-11-17 02:08:16.774706. Total connections from this IP: 3
+2024-11-17 02:08:18 - User user1 logged in from ('127.0.0.1', 61062)
+2024-11-17 02:08:19 - User user2 logged in from ('127.0.0.1', 61063)
+2024-11-17 02:08:19 - User user3 logged in from ('127.0.0.1', 61064)
+2024-11-17 02:08:25 - User user1 disconnected from ('127.0.0.1', 61062). Session duration: 0:00:08.556940
+2024-11-17 02:08:25 - User user2 disconnected from ('127.0.0.1', 61063). Session duration: 0:00:08.556943
+2024-11-17 02:08:25 - User user3 disconnected from ('127.0.0.1', 61064). Session duration: 0:00:08.556918
+2024-11-17 02:11:00 - Server started on localhost:5904
+2024-11-17 02:11:04 - New connection from ('127.0.0.1', 61543) at 2024-11-17 02:11:04.084796. Total connections from this IP: 1
+2024-11-17 02:11:04 - New connection from ('127.0.0.1', 61544) at 2024-11-17 02:11:04.085028. Total connections from this IP: 2
+2024-11-17 02:11:04 - New connection from ('127.0.0.1', 61545) at 2024-11-17 02:11:04.085140. Total connections from this IP: 3
+2024-11-17 02:11:06 - User user1 logged in from ('127.0.0.1', 61543)
+2024-11-17 02:11:06 - User user2 logged in from ('127.0.0.1', 61544)
+2024-11-17 02:11:07 - User user3 logged in from ('127.0.0.1', 61545)
+2024-11-17 02:11:41 - User user1 disconnected from ('127.0.0.1', 61543). Session duration: 0:00:37.104863
+2024-11-17 02:11:41 - User user2 disconnected from ('127.0.0.1', 61544). Session duration: 0:00:37.104848
+2024-11-17 02:11:41 - User user3 disconnected from ('127.0.0.1', 61545). Session duration: 0:00:37.104889
+2024-11-23 01:11:22 - Server started on localhost:5904
+2024-11-23 01:35:12 - New connection from ('127.0.0.1', 54863) at 2024-11-23 01:35:12.182523. Total connections from this IP: 1
+2024-11-23 01:38:08 - Server started on localhost:5904
+2024-11-23 01:38:28 - New connection from ('127.0.0.1', 55413) at 2024-11-23 01:38:28.259467. Total connections from this IP: 1
+2024-11-23 01:44:30 - Unknown client disconnected from ('127.0.0.1', 55413)
+2024-11-23 01:45:30 - New connection from ('127.0.0.1', 56860) at 2024-11-23 01:45:30.328217. Total connections from this IP: 1
+2024-11-23 01:49:44 - Unknown client disconnected from ('127.0.0.1', 56860)
+2024-11-23 01:49:46 - New connection from ('127.0.0.1', 57596) at 2024-11-23 01:49:46.248680. Total connections from this IP: 1
+2024-11-23 01:52:36 - Server started on localhost:5904
+2024-11-23 01:52:39 - New connection from ('127.0.0.1', 58603) at 2024-11-23 01:52:39.769345. Total connections from this IP: 1
+2024-11-23 01:53:34 - Server started on localhost:5904
+2024-11-23 01:53:34 - New connection from ('127.0.0.1', 58902) at 2024-11-23 01:53:34.418271. Total connections from this IP: 1
+2024-11-23 01:53:41 - New connection from ('127.0.0.1', 58917) at 2024-11-23 01:53:41.617897. Total connections from this IP: 2
+2024-11-23 01:53:41 - User testuser logged in from ('127.0.0.1', 58917)
+2024-11-23 01:53:56 - User testuser disconnected from ('127.0.0.1', 58917). Session duration: 0:00:15.014126
+2024-11-23 01:56:08 - Unknown client disconnected from ('127.0.0.1', 58902)
+2024-11-23 01:56:12 - New connection from ('127.0.0.1', 59347) at 2024-11-23 01:56:12.558595. Total connections from this IP: 1
+2024-11-23 01:56:32 - User 123 logged in from ('127.0.0.1', 59347)
+2024-11-23 01:59:55 - Server started on localhost:5904
+2024-11-23 01:59:56 - New connection from ('127.0.0.1', 60128) at 2024-11-23 01:59:56.923025. Total connections from this IP: 1
+2024-11-23 02:00:00 - New connection from ('127.0.0.1', 60139) at 2024-11-23 02:00:00.905001. Total connections from this IP: 2
+2024-11-23 02:00:00 - New connection from ('127.0.0.1', 60140) at 2024-11-23 02:00:00.905326. Total connections from this IP: 3
+2024-11-23 02:00:00 - New connection from ('127.0.0.1', 60141) at 2024-11-23 02:00:00.905594. Total connections from this IP: 4
+2024-11-23 02:00:02 - User user1 logged in from ('127.0.0.1', 60139)
+2024-11-23 02:00:03 - User user2 logged in from ('127.0.0.1', 60140)
+2024-11-23 02:00:03 - User user3 logged in from ('127.0.0.1', 60141)
+2024-11-23 02:00:38 - User user1 disconnected from ('127.0.0.1', 60139). Session duration: 0:00:37.103477
+2024-11-23 02:00:38 - User user2 disconnected from ('127.0.0.1', 60140). Session duration: 0:00:37.103422
+2024-11-23 02:00:38 - User user3 disconnected from ('127.0.0.1', 60141). Session duration: 0:00:37.103220
+2024-11-23 02:05:52 - Unknown client disconnected from ('127.0.0.1', 60128)
+2024-11-23 02:12:33 - New connection from ('127.0.0.1', 62399) at 2024-11-23 02:12:33.875982. Total connections from this IP: 1
+2024-11-23 02:12:59 - Unknown client disconnected from ('127.0.0.1', 62399)
+2024-11-23 02:15:57 - New connection from ('127.0.0.1', 62987) at 2024-11-23 02:15:57.593485. Total connections from this IP: 1
+2024-11-23 02:22:10 - Server started on localhost:5904
+2024-11-23 02:22:14 - Server started on localhost:5904
+2024-11-23 02:22:15 - Server started on localhost:5904
+2024-11-23 02:22:16 - Server started on localhost:5904
+2024-11-23 02:22:16 - Server started on localhost:5904
+2024-11-23 02:22:16 - Server started on localhost:5904
+2024-11-23 02:22:18 - Server started on localhost:5904
+2024-11-23 02:22:18 - Server started on localhost:5904
+2024-11-23 02:22:33 - New connection from ('127.0.0.1', 64115) at 2024-11-23 02:22:33.434237. Total connections from this IP: 1
+2024-11-23 02:24:49 - Unknown client disconnected from ('127.0.0.1', 64115)
+2024-11-23 02:24:55 - New connection from ('127.0.0.1', 64521) at 2024-11-23 02:24:55.326141. Total connections from this IP: 1
+2024-11-23 02:26:19 - Unknown client disconnected from ('127.0.0.1', 64521)
+2024-11-23 02:26:20 - New connection from ('127.0.0.1', 64787) at 2024-11-23 02:26:20.545855. Total connections from this IP: 1
+2024-11-23 02:29:12 - Unknown client disconnected from ('127.0.0.1', 64787)
+2024-11-23 02:29:15 - New connection from ('127.0.0.1', 65244) at 2024-11-23 02:29:15.360054. Total connections from this IP: 1
+2024-11-23 02:29:29 - User 123 logged in from ('127.0.0.1', 65244)
+2024-11-23 02:29:36 - New connection from ('127.0.0.1', 65316) at 2024-11-23 02:29:36.698417. Total connections from this IP: 2
+2024-11-23 02:29:53 - User 1234 logged in from ('127.0.0.1', 65316)
+2024-11-23 02:33:44 - User 1234 disconnected from ('127.0.0.1', 65316). Session duration: 0:04:07.568258
+2024-11-23 02:33:45 - User 123 disconnected from ('127.0.0.1', 65244). Session duration: 0:04:30.217965
+2024-11-23 02:33:48 - New connection from ('127.0.0.1', 49637) at 2024-11-23 02:33:48.843320. Total connections from this IP: 1
+2024-11-23 02:33:52 - User 123 logged in from ('127.0.0.1', 49637)
+2024-11-23 02:33:54 - User 123 disconnected from ('127.0.0.1', 49637). Session duration: 0:00:05.458604
+2024-11-23 02:33:56 - New connection from ('127.0.0.1', 49664) at 2024-11-23 02:33:56.603274. Total connections from this IP: 1
+2024-11-23 02:34:06 - Unknown client disconnected from ('127.0.0.1', 49664)
+2024-11-23 02:35:22 - New connection from ('127.0.0.1', 49927) at 2024-11-23 02:35:22.308382. Total connections from this IP: 1
+2024-11-23 02:35:31 - User 123 logged in from ('127.0.0.1', 49927)
+2024-11-23 02:35:33 - User 123 disconnected from ('127.0.0.1', 49927). Session duration: 0:00:11.233999
+2024-11-23 02:35:37 - New connection from ('127.0.0.1', 49971) at 2024-11-23 02:35:37.038438. Total connections from this IP: 1
+2024-11-23 02:36:48 - Unknown client disconnected from ('127.0.0.1', 49971)
+2024-11-23 02:36:50 - New connection from ('127.0.0.1', 50307) at 2024-11-23 02:36:50.719479. Total connections from this IP: 1
+2024-11-23 02:36:54 - User 123 logged in from ('127.0.0.1', 50307)
+2024-11-23 02:36:55 - User 123 disconnected from ('127.0.0.1', 50307). Session duration: 0:00:05.235048
+2024-11-23 02:36:57 - New connection from ('127.0.0.1', 50323) at 2024-11-23 02:36:57.645259. Total connections from this IP: 1
+2024-11-23 02:38:08 - Unknown client disconnected from ('127.0.0.1', 50323)
+2024-11-23 02:38:09 - New connection from ('127.0.0.1', 50505) at 2024-11-23 02:38:09.917693. Total connections from this IP: 1
+2024-11-23 02:41:42 - Unknown client disconnected from ('127.0.0.1', 50505)
+2024-11-23 02:41:44 - New connection from ('127.0.0.1', 51104) at 2024-11-23 02:41:44.182754. Total connections from this IP: 1
+2024-11-23 02:43:34 - Unknown client disconnected from ('127.0.0.1', 51104)
+2024-11-23 02:43:35 - New connection from ('127.0.0.1', 51402) at 2024-11-23 02:43:35.490800. Total connections from this IP: 1
+2024-11-23 02:43:42 - User 123 logged in from ('127.0.0.1', 51402)
+2024-11-23 02:45:49 - New connection from ('127.0.0.1', 51758) at 2024-11-23 02:45:49.464662. Total connections from this IP: 2
+2024-11-23 02:46:06 - User 1234 logged in from ('127.0.0.1', 51758)
+2024-11-23 02:54:54 - New connection from ('127.0.0.1', 53342) at 2024-11-23 02:54:54.521729. Total connections from this IP: 3
+2024-11-23 02:54:56 - User 123 disconnected from ('127.0.0.1', 51402). Session duration: 0:11:21.182156
+2024-11-23 02:54:58 - User 1234 disconnected from ('127.0.0.1', 51758). Session duration: 0:09:08.658052
+2024-11-23 02:55:00 - User 123 logged in from ('127.0.0.1', 53342)
+2024-11-23 02:55:05 - New connection from ('127.0.0.1', 53368) at 2024-11-23 02:55:05.151024. Total connections from this IP: 2
+2024-11-23 02:55:10 - User 1234 logged in from ('127.0.0.1', 53368)
+2024-11-23 02:56:26 - New connection from ('127.0.0.1', 53602) at 2024-11-23 02:56:26.053956. Total connections from this IP: 3
+2024-11-23 02:56:40 - User 12345 logged in from ('127.0.0.1', 53602)
+2024-11-23 02:57:41 - User 123 disconnected from ('127.0.0.1', 53342). Session duration: 0:02:47.297633
+2024-11-23 02:57:43 - User 1234 disconnected from ('127.0.0.1', 53368). Session duration: 0:02:38.013805
+2024-11-23 02:57:44 - User 12345 disconnected from ('127.0.0.1', 53602). Session duration: 0:01:18.369370
+2024-11-23 03:04:00 - New connection from ('127.0.0.1', 54798) at 2024-11-23 03:04:00.003449. Total connections from this IP: 1
+2024-11-23 03:04:04 - User 123 logged in from ('127.0.0.1', 54798)
+2024-11-23 03:05:21 - User 123 disconnected from ('127.0.0.1', 54798). Session duration: 0:01:21.208277
+2024-11-23 03:05:22 - New connection from ('127.0.0.1', 55033) at 2024-11-23 03:05:22.913399. Total connections from this IP: 1
+2024-11-23 03:05:25 - User 123 logged in from ('127.0.0.1', 55033)
+2024-11-23 03:06:20 - User 123 disconnected from ('127.0.0.1', 55033). Session duration: 0:00:58.083597
+2024-11-23 03:06:22 - New connection from ('127.0.0.1', 55205) at 2024-11-23 03:06:22.819614. Total connections from this IP: 1
+2024-11-23 03:06:26 - User 123 logged in from ('127.0.0.1', 55205)
+2024-11-23 03:09:04 - User 123 disconnected from ('127.0.0.1', 55205). Session duration: 0:02:41.995369
+2024-11-23 03:09:06 - New connection from ('127.0.0.1', 55676) at 2024-11-23 03:09:06.331965. Total connections from this IP: 1
+2024-11-23 03:09:11 - User 123 logged in from ('127.0.0.1', 55676)
+2024-11-23 03:09:57 - New connection from ('127.0.0.1', 55829) at 2024-11-23 03:09:57.660550. Total connections from this IP: 2
+2024-11-23 03:10:02 - User 1234 logged in from ('127.0.0.1', 55829)
+2024-11-23 03:10:15 - User 1234 disconnected from ('127.0.0.1', 55829). Session duration: 0:00:17.988889
+2024-11-23 03:10:18 - User 123 disconnected from ('127.0.0.1', 55676). Session duration: 0:01:12.220477
+2024-11-23 03:29:33 - New connection from ('127.0.0.1', 59424) at 2024-11-23 03:29:33.547830. Total connections from this IP: 1
+2024-11-23 03:29:37 - User 123 logged in from ('127.0.0.1', 59424)
+2024-11-23 03:33:20 - New connection from ('127.0.0.1', 60044) at 2024-11-23 03:33:20.379058. Total connections from this IP: 2
+2024-11-23 03:33:26 - User 1234 logged in from ('127.0.0.1', 60044)
+2024-11-23 04:01:12 - New connection from ('127.0.0.1', 65469) at 2024-11-23 04:01:12.242218. Total connections from this IP: 3
+2024-11-23 04:01:15 - User 123 logged in from ('127.0.0.1', 65469)
+2024-11-23 04:01:45 - New connection from ('127.0.0.1', 49179) at 2024-11-23 04:01:45.510311. Total connections from this IP: 4
+2024-11-23 04:02:00 - User 1234 logged in from ('127.0.0.1', 49179)
+2024-11-23 04:02:15 - User 1234 disconnected from ('127.0.0.1', 60044). Session duration: 0:28:54.751640
+2024-11-23 04:02:19 - User 123 disconnected from ('127.0.0.1', 59424). Session duration: 0:32:45.533219
+2024-11-23 04:02:48 - New connection from ('127.0.0.1', 49343) at 2024-11-23 04:02:48.459431. Total connections from this IP: 1
+2024-11-23 04:02:53 - User 1234 logged in from ('127.0.0.1', 49343)
+2024-11-23 04:03:07 - New connection from ('127.0.0.1', 49400) at 2024-11-23 04:03:07.525634. Total connections from this IP: 2
+2024-11-23 04:03:12 - User 123 logged in from ('127.0.0.1', 49400)
+2024-11-23 04:06:13 - User 123 disconnected from ('127.0.0.1', 49400). Session duration: 0:03:05.600727
+2024-11-23 04:06:16 - User 1234 disconnected from ('127.0.0.1', 49343). Session duration: 0:03:28.250214
+2024-11-23 04:06:19 - New connection from ('127.0.0.1', 49942) at 2024-11-23 04:06:19.693865. Total connections from this IP: 1
+2024-11-23 04:06:23 - New connection from ('127.0.0.1', 49965) at 2024-11-23 04:06:23.541668. Total connections from this IP: 2
+2024-11-23 04:06:28 - New connection from ('127.0.0.1', 49979) at 2024-11-23 04:06:28.323789. Total connections from this IP: 3
+2024-11-23 04:06:34 - User 123 logged in from ('127.0.0.1', 49965)
+2024-11-23 04:06:39 - User 1234 logged in from ('127.0.0.1', 49942)
+2024-11-23 04:06:46 - User 12345 logged in from ('127.0.0.1', 49979)
+2024-11-23 04:17:35 - User 1234 disconnected from ('127.0.0.1', 49942). Session duration: 0:11:15.640873
+2024-11-23 04:17:36 - User 123 disconnected from ('127.0.0.1', 49965). Session duration: 0:11:12.798169
+2024-11-23 04:17:37 - User 12345 disconnected from ('127.0.0.1', 49979). Session duration: 0:11:08.878541
+2024-11-23 04:39:59 - Server started on localhost:5904
+2024-11-23 06:14:02 - New connection from ('127.0.0.1', 49885) at 2024-11-23 06:14:02.395990. Total connections from this IP: 1
+2024-11-23 06:14:30 - User 123 logged in from ('127.0.0.1', 49885)
+2024-11-23 06:25:35 - New connection from ('127.0.0.1', 51311) at 2024-11-23 06:25:35.973885. Total connections from this IP: 2
+2024-11-23 06:25:36 - User 123 disconnected from ('127.0.0.1', 49885). Session duration: 0:11:33.662638
+2024-11-23 06:25:47 - User 123 logged in from ('127.0.0.1', 51311)
+2024-11-23 06:34:19 - User 123 disconnected from ('127.0.0.1', 51311). Session duration: 0:08:43.742129
+2024-11-23 06:34:21 - New connection from ('127.0.0.1', 54272) at 2024-11-23 06:34:21.277159. Total connections from this IP: 1
+2024-11-23 06:34:50 - Unknown client disconnected from ('127.0.0.1', 54272)
+2024-11-23 06:34:52 - New connection from ('127.0.0.1', 54394) at 2024-11-23 06:34:52.668250. Total connections from this IP: 1
+2024-11-23 06:35:23 - User 123456 logged in from ('127.0.0.1', 54394)
+2024-11-23 06:36:09 - User 123456 disconnected from ('127.0.0.1', 54394). Session duration: 0:01:17.286307
+2024-11-23 06:36:11 - New connection from ('127.0.0.1', 54583) at 2024-11-23 06:36:11.592721. Total connections from this IP: 1
+2024-11-23 06:36:17 - User 123 logged in from ('127.0.0.1', 54583)
+2024-11-23 06:51:32 - New connection from ('127.0.0.1', 56146) at 2024-11-23 06:51:32.628893. Total connections from this IP: 2
+2024-11-23 06:51:52 - User 132 logged in from ('127.0.0.1', 56146)
+2024-11-23 06:52:00 - User 123 disconnected from ('127.0.0.1', 54583). Session duration: 0:15:48.607352
+2024-11-23 06:52:01 - New connection from ('127.0.0.1', 56151) at 2024-11-23 06:52:01.864945. Total connections from this IP: 2
+2024-11-23 06:52:16 - User 1234 logged in from ('127.0.0.1', 56151)
+2024-11-23 06:52:44 - User 132 disconnected from ('127.0.0.1', 56146). Session duration: 0:01:11.917890
+2024-11-23 06:52:48 - New connection from ('127.0.0.1', 56231) at 2024-11-23 06:52:48.698880. Total connections from this IP: 2
+2024-11-23 06:53:11 - User 1234 disconnected from ('127.0.0.1', 56151). Session duration: 0:01:09.749668
+2024-11-23 06:56:27 - New connection from ('127.0.0.1', 58960) at 2024-11-23 06:56:27.819079. Total connections from this IP: 2
+2024-11-23 06:56:28 - New connection from ('127.0.0.1', 58968) at 2024-11-23 06:56:28.615406. Total connections from this IP: 3
+2024-11-23 06:56:37 - Unknown client disconnected from ('127.0.0.1', 58960)
+2024-11-23 06:56:40 - Unknown client disconnected from ('127.0.0.1', 58968)
+2024-11-23 06:56:41 - Unknown client disconnected from ('127.0.0.1', 56231)
+2024-11-23 06:59:54 - Server started on localhost:5904
+2024-11-23 07:00:00 - New connection from ('127.0.0.1', 59827) at 2024-11-23 07:00:00.732746. Total connections from this IP: 1
+2024-11-23 07:00:02 - New connection from ('127.0.0.1', 59847) at 2024-11-23 07:00:02.347450. Total connections from this IP: 2
+2024-11-23 07:00:03 - New connection from ('127.0.0.1', 59864) at 2024-11-23 07:00:03.737737. Total connections from this IP: 3
+2024-11-23 07:00:27 - User 123 logged in from ('127.0.0.1', 59827)
+2024-11-23 07:01:27 - User 1234 logged in from ('127.0.0.1', 59847)
+2024-11-23 07:03:36 - User 111 logged in from ('127.0.0.1', 59864)
+2024-11-23 07:15:58 - New connection from ('127.0.0.1', 63064) at 2024-11-23 07:15:58.787560. Total connections from this IP: 4
+2024-11-23 07:16:10 - User 1234 logged in from ('127.0.0.1', 63064)
+2024-11-23 07:20:08 - User 123 disconnected from ('127.0.0.1', 59827). Session duration: 0:20:07.792047
+2024-11-23 07:20:09 - User 111 disconnected from ('127.0.0.1', 59864). Session duration: 0:20:05.968926
+2024-11-23 07:20:21 - User 1234 disconnected from ('127.0.0.1', 63064). Session duration: 0:04:22.961887
+2024-11-23 07:22:47 - New connection from ('127.0.0.1', 64583) at 2024-11-23 07:22:47.782445. Total connections from this IP: 1
+2024-11-23 07:22:49 - New connection from ('127.0.0.1', 64599) at 2024-11-23 07:22:49.805130. Total connections from this IP: 2
+2024-11-23 07:22:51 - New connection from ('127.0.0.1', 64613) at 2024-11-23 07:22:51.182689. Total connections from this IP: 3
+2024-11-23 07:23:11 - User 123 logged in from ('127.0.0.1', 64583)
+2024-11-23 07:23:21 - User 1234 logged in from ('127.0.0.1', 64599)
+2024-11-23 07:23:39 - User 111 logged in from ('127.0.0.1', 64613)
+2024-11-23 07:27:24 - User 123 disconnected from ('127.0.0.1', 64583). Session duration: 0:04:37.016206
+2024-11-23 07:27:26 - User 1234 disconnected from ('127.0.0.1', 64599). Session duration: 0:04:36.772198
+2024-11-23 07:27:28 - User 111 disconnected from ('127.0.0.1', 64613). Session duration: 0:04:37.344729
+2024-11-23 16:47:40 - Server started on localhost:5904
+2024-11-23 16:47:48 - New connection from ('127.0.0.1', 65292) at 2024-11-23 16:47:48.380841. Total connections from this IP: 1
+2024-11-23 16:47:49 - New connection from ('127.0.0.1', 65309) at 2024-11-23 16:47:49.805754. Total connections from this IP: 2
+2024-11-23 16:47:51 - Unknown client disconnected from ('127.0.0.1', 65309)
+2024-11-23 16:47:51 - Unknown client disconnected from ('127.0.0.1', 65292)
+2024-11-23 16:48:38 - New connection from ('127.0.0.1', 65519) at 2024-11-23 16:48:38.747345. Total connections from this IP: 1
+2024-11-23 16:48:56 - User 123 logged in from ('127.0.0.1', 65519)
+2024-11-23 16:49:25 - New connection from ('127.0.0.1', 49309) at 2024-11-23 16:49:25.815063. Total connections from this IP: 2
+2024-11-23 16:49:33 - User 1234 logged in from ('127.0.0.1', 49309)
+2024-11-23 16:51:41 - New connection from ('127.0.0.1', 50136) at 2024-11-23 16:51:41.301177. Total connections from this IP: 3
+2024-11-23 16:51:53 - User 111 logged in from ('127.0.0.1', 50136)
+2024-11-23 16:58:02 - User 111 disconnected from ('127.0.0.1', 50136). Session duration: 0:06:20.964984
+2024-11-23 16:58:02 - User 123 disconnected from ('127.0.0.1', 65519). Session duration: 0:09:23.519350
+2024-11-23 16:58:02 - User 1234 disconnected from ('127.0.0.1', 49309). Session duration: 0:08:36.451632
+2024-11-23 17:01:46 - New connection from ('127.0.0.1', 65127) at 2024-11-23 17:01:46.433092. Total connections from this IP: 1
+2024-11-23 17:01:52 - Unknown client disconnected from ('127.0.0.1', 65127)
+2024-11-23 17:01:56 - New connection from ('127.0.0.1', 65158) at 2024-11-23 17:01:56.904490. Total connections from this IP: 1
+2024-11-23 17:01:59 - Unknown client disconnected from ('127.0.0.1', 65158)
+2024-11-23 17:04:20 - New connection from ('127.0.0.1', 50915) at 2024-11-23 17:04:20.035418. Total connections from this IP: 1
+2024-11-23 17:04:27 - Unknown client disconnected from ('127.0.0.1', 50915)
+2024-11-23 17:04:29 - New connection from ('127.0.0.1', 50946) at 2024-11-23 17:04:29.046496. Total connections from this IP: 1
+2024-11-23 17:04:37 - Unknown client disconnected from ('127.0.0.1', 50946)
+2024-11-23 17:04:39 - New connection from ('127.0.0.1', 50977) at 2024-11-23 17:04:39.205260. Total connections from this IP: 1
+2024-11-23 17:04:50 - New connection from ('127.0.0.1', 51013) at 2024-11-23 17:04:50.882208. Total connections from this IP: 2
+2024-11-23 17:05:05 - User 123 logged in from ('127.0.0.1', 51013)
+2024-11-23 17:05:28 - User 1234 logged in from ('127.0.0.1', 50977)
+2024-11-23 17:07:38 - User 1234 disconnected from ('127.0.0.1', 50977). Session duration: 0:02:58.938872
+2024-11-23 17:07:39 - New connection from ('127.0.0.1', 51541) at 2024-11-23 17:07:39.820249. Total connections from this IP: 2
+2024-11-23 17:08:03 - Unknown client disconnected from ('127.0.0.1', 51541)
+2024-11-23 17:10:55 - Server started on localhost:5904
+2024-11-23 17:11:16 - New connection from ('127.0.0.1', 52625) at 2024-11-23 17:11:16.264784. Total connections from this IP: 1
+2024-11-23 17:11:29 - User a logged in from ('127.0.0.1', 52625)
+2024-11-23 17:11:45 - New connection from ('127.0.0.1', 52727) at 2024-11-23 17:11:45.393168. Total connections from this IP: 2
+2024-11-23 17:11:46 - Unknown client disconnected from ('127.0.0.1', 52727)
+2024-11-23 17:11:54 - New connection from ('127.0.0.1', 52763) at 2024-11-23 17:11:54.394137. Total connections from this IP: 2
+2024-11-23 17:12:04 - User B logged in from ('127.0.0.1', 52763)
+2024-11-23 17:13:26 - New connection from ('127.0.0.1', 53091) at 2024-11-23 17:13:26.825559. Total connections from this IP: 3
+2024-11-23 17:13:49 - User c logged in from ('127.0.0.1', 53091)
+2024-11-23 17:16:11 - User B disconnected from ('127.0.0.1', 52763). Session duration: 0:04:16.949978
+2024-11-23 17:16:28 - New connection from ('127.0.0.1', 53752) at 2024-11-23 17:16:28.942394. Total connections from this IP: 3
+2024-11-23 17:18:23 - Server started on localhost:5904
+2024-11-23 17:18:38 - New connection from ('127.0.0.1', 54241) at 2024-11-23 17:18:38.496700. Total connections from this IP: 1
+2024-11-23 17:18:41 - New connection from ('127.0.0.1', 54251) at 2024-11-23 17:18:41.852814. Total connections from this IP: 2
+2024-11-23 17:18:49 - User B logged in from ('127.0.0.1', 54241)
+2024-11-23 17:18:52 - User a logged in from ('127.0.0.1', 54251)
+2024-11-23 17:19:58 - New connection from ('127.0.0.1', 54548) at 2024-11-23 17:19:58.389905. Total connections from this IP: 3
+2024-11-23 17:20:09 - User d logged in from ('127.0.0.1', 54548)
+2024-11-23 17:22:22 - User B disconnected from ('127.0.0.1', 54241). Session duration: 0:03:44.483565
+2024-11-23 17:30:02 - User a disconnected from ('127.0.0.1', 54251). Session duration: 0:11:21.103311
+2024-11-23 17:30:02 - User d disconnected from ('127.0.0.1', 54548). Session duration: 0:10:04.566759
